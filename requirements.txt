@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+faster-whisper
+transformers
+sentencepiece
+torch
+edge-tts
+pydub
+anthropic
